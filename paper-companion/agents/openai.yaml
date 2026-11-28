@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文伴读网页制作"
+  short_description: "将论文PDF制作成离线中文伴读网页，配套逐段讲解、基础补充与原页核对"
+  default_prompt: "使用 $paper-companion 将这篇论文制作成可离线阅读的中文伴读网页，按段落提供讲解、基础补充和原页核对。"

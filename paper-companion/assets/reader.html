@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- @@MARKER@@ -->
+<html lang="@@LANG@@">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>@@TITLE@@ · 论文伴读</title><link rel="stylesheet" href="reader.css"><script defer src="reader.js"></script></head>
+<body>
+<a class="skip" href="#top">跳至正文</a>
+<header class="masthead"><span class="brand">阅 · 论文伴读</span><span>离线文档 / 原页可核对</span></header>
+<div class="workspace">
+<nav class="toc" aria-label="章节目录"><h2>阅读目录</h2>@@TOC@@<a class="pdf-link" href="@@PDF@@" target="_blank" rel="noopener">打开原始PDF ↗</a><p>按段落编号讨论。<br>Ctrl+F 搜索全文。</p></nav>
+<main id="top">
+<header class="hero"><p class="eyebrow">译文 · 解释 · 基础 · 证据</p><h1>@@TITLE@@</h1><p class="original-title">@@SUBTITLE@@</p><p>@@AUTHORS@@</p><p class="source-label">@@META@@</p><p class="review-state">@@REVIEW@@</p><p>主栏对应原文；旁栏提供助手讲解。材料已整理与实际阅读、用户理解分别记录。</p></header>
+<div class="toolbar" aria-label="阅读工具"><span>按自己的节奏阅读</span><div><button id="toggle-notes" aria-pressed="false" type="button">隐藏讲解</button><button id="toggle-basics" aria-pressed="false" type="button">展开基础</button><button id="font-down" aria-label="缩小字号" type="button">A−</button><button id="font-up" aria-label="放大字号" type="button">A＋</button></div></div>
+@@CONTENTS@@
+<footer><h2>把疑问带回讨论</h2><p>可用段落ID、公式或图表编号定位问题。教学示例与论文结果分别标注；未解决问题保留核对状态。</p><a href="#top">返回开头 ↑</a></footer>
+</main></div>
+<dialog id="source-dialog" aria-labelledby="source-title"><div class="source-toolbar"><h2 id="source-title">原页核对</h2><div><button id="source-prev" type="button">上一页</button><button id="source-next" type="button">下一页</button><button id="source-close" type="button">关闭 ×</button></div></div><p>图像用于核对排版；提取文字可能有字符或顺序误差。</p><img id="source-image" alt="原始PDF页面"><details><summary>提取文字</summary><pre id="source-text"></pre></details></dialog>
+<script id="original-pages" type="application/json">@@SOURCE_JSON@@</script>
+<noscript>JavaScript未启用：正文及讲解仍可阅读，原页请打开原始PDF核对。</noscript>
+</body></html>
